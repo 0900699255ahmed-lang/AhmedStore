@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فخامة السودان | للأناقة الرجالية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+        .glass-effect { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .gold-gradient { background: linear-gradient(135deg, #c5a059 0%, #8e6d2f 100%); }
+        .hero-zoom { transition: transform 20s linear; }
+        .hero-zoom:hover { transform: scale(1.2); }
+    </style>
+</head>
+<body class="bg-[#050505] text-white">
+
+    <nav class="fixed w-full z-50 px-6 py-4 glass-effect mt-4 mx-auto max-w-[95%] rounded-2xl flex justify-between items-center">
+        <div class="text-2xl font-black tracking-tighter italic">SUDAN<span class="text-[#c5a059]">ELEGANCE</span></div>
+        <div class="flex gap-2">
+            <button class="bg-[#c5a059] text-black px-4 py-2 rounded-xl text-xs font-black uppercase shadow-[0_0_15px_rgba(197,160,89,0.4)]">دخول عبر Google</button>
+        </div>
+    </nav>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1490367532201-b9bc1dc483f6?q=80&w=2070" 
+                 class="w-full h-full object-cover opacity-40 hero-zoom" alt="Main Model">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-black"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6">
+            <span class="text-[#c5a059] font-bold tracking-[5px] text-sm mb-4 block uppercase">مجموعة 2026 الحصرية</span>
+            <h1 class="text-5xl md:text-8xl font-black mb-6 leading-[1.1] drop-shadow-2xl">أناقة الرجل <br> <span class="text-[#c5a059]">السيادي</span></h1>
+            <p class="text-gray-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">لم نعد نبيع الملابس فحسب، نحن نصمم هيبتك. جودة عالمية تصلك أينما كنت في السودان.</p>
+            
+            <div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+                <a href="https://wa.me/249968359011" 
+                   class="w-full md:w-auto flex items-center justify-center gap-3 bg-[#25D366] text-white px-10 py-5 rounded-2xl font-black text-xl hover:shadow-[0_0_30px_rgba(37,211,102,0.4)] transition-all active:scale-95">
+                   <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" class="w-6 h-6 invert" alt="WhatsApp">
+                   اطلب عبر واتساب
+                </a>
+                <button class="w-full md:w-auto glass-effect px-10 py-5 rounded-2xl font-black text-lg hover:bg-white hover:text-black transition-all">
+                    الاشتراك بالبريد
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-[#080808]">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass-effect p-10 rounded-[2rem] hover:border-[#c5a059] transition-all group">
+                <div class="w-14 h-14 gold-gradient rounded-2xl flex items-center justify-center mb-6 shadow-lg">👑</div>
+                <h3 class="text-2xl font-bold mb-4 group-hover:text-[#c5a059] transition-colors">خياطة ملكية</h3>
+                <p class="text-gray-500">نهتم بأدق التفاصيل من الأزرار إلى نوع الخيوط المستخدمة.</p>
+            </div>
+            <div class="glass-effect p-10 rounded-[2rem] hover:border-[#c5a059] transition-all group">
+                <div class="w-14 h-14 gold-gradient rounded-2xl flex items-center justify-center mb-6 shadow-lg">⚡</div>
+                <h3 class="text-2xl font-bold mb-4 group-hover:text-[#c5a059] transition-colors">توصيل برق</h3>
+                <p class="text-gray-500">نصل إليك في الخرطوم، مدني، بورتسودان وجميع الولايات في زمن قياسي.</p>
+            </div>
+            <div class="glass-effect p-10 rounded-[2rem] hover:border-[#c5a059] transition-all group">
+                <div class="w-14 h-14 gold-gradient rounded-2xl flex items-center justify-center mb-6 shadow-lg">🔒</div>
+                <h3 class="text-2xl font-bold mb-4 group-hover:text-[#c5a059] transition-colors">دفع آمن</h3>
+                <p class="text-gray-500">نقبل التحويل البنكي، "بنكك"، أو الدفع نقداً عند الاستلام.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 text-center">
+        <div class="mb-6 opacity-50 font-bold tracking-widest">SUDAN ELEGANCE | OFFICIAL STORE</div>
+        <p class="text-gray-600">للإستفسارات الفورية: 0968359011</p>
+    </footer>
+
+</body>
+</html>
